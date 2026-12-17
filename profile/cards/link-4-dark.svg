@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="88" viewBox="0 0 280 88" role="img" aria-label="Email">
+  <style>
+    @font-face{font-family:JetBrains Mono;src:url(data:font/woff2;base64,d09GMgABAAAAAARgABAAAAAACMAAAAQHAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVF4AZBEICoU8hCMLHAABNgIkAzQEIAWEPgcgDAcb8wbIngNu0zwiOiIibtF4OMpHI2+uhBYfQbVW/1k9czTwCEgBKgT1niZJFlkYQKEQwqPcp4EU4If1AT37l9bJJ3I90ZVT54pcwfGPN33Zs7lp/JP6v8y/cP8DAMP+/++dvvv/bxCMDd6JAk6ok81J2x71qRNlbQtoEu9NawBt4ayTSN6Uu4cnKABb15UIVIAkCW1Ch0IIFAagEYv7RpSQyKEpCBRm6MIbGZ2xg4kEMAexTj6cAfJXSVxRL3Zwdh8kCAQ5gHZb68laXilPm4jVaCEdzzFgKRuB2Iyq6AASHbRi6LhkIeCJBfzZn3/PCD+PKBkC4sLHl6RR6Q2GEAqhXUIPfIzA2+P2RAiwdSfjI+YKoywhkgkpugACGVLkcRbSA5DqQ2MzEM9AQrazLdJuAqtAF/PwsUCvQaMYLH9TixxBvoruhnvuuOa8UVaA4sJNdQY16AcqPMUX9AE9ACQB6NRUcLY4RHtHVbUOHEiRncdU1BbKRKpJpYFS732xZP2zDEpYqwCU3GXUYoqoFXkpZ5e5JnRYv+VM3237BmsoQZHte6kFBmtJ/Y7nEdL6mRdEqxJVxr4n5PFnNPmyPMqJ50hFFL33PlOfeElEcfwR9r6iosyKqFOpPv7iRQCc771R7k8r++x7uiQ0rSzIVKYi23eyOH7ct33mJup8qzxxw94H0268Tj54bZh8572t0Flfrv/0f/56mqZz/uNo7Jcv/VIwWcAfloNds6Fug/wwf1Hhhv7o0BqMNGJLv5+SVXT8O9v/KdbQdpS0cNIIOVUf9Vlivj6pSxwSBiul+KdDY9eOjNo1qqP11Q8bKjsLuvSSvrBCY/EzypSWnftrtrG3rq9jsr1q7HBpZXHZN6xfc2/V0TX5s7ty8Sn9ufm95T+LvXdvz1JnnJLrGjXeteBlmbBoUmV324Gi/LLcopqG0Y69iitZD+iV37L2D1zJ/kbT59kHMf5o5mSaTJ6ZKZelTYI3igStqs6ybcwHrIc0PpOqVQJpVv77VPEpS+eWH+387AO8eX19K1i88fLrn0bFScv/glYJBN/HnTaNsD84Dwg6XKdN0EuoAgewEIYR6JRVgeydusBbgdo57W5o3W+5TELpuEzkHXjgd8kNA7zjJp0852ZmW8vNTeDituhnhNNqnCypoNLLm9vDE537GMU/1QWJNTh+jIBBEQwflp2GE8vNI2KIU0SXEAYrIGwUJ4BTSs7JLcqHEaLmFBLG4gRkqFKmSqXK9a4MLi/DtMKjmZerS/PpybXMT4zvxpmWFHqj9q62CufPoGyBM4s715sQwpniZF9br1NUhAcnNMtWsOf3RUwLa1KunBsrwiPKpowdx6/8hFzL34sL8Wn1mqkCIfpONLf8FA==) format('woff2');font-weight:400}
+    .card-bg{fill:#140A0B;stroke:#2E1A1C;stroke-width:2}
+    .primary{fill:#FBF3EC}
+    .secondary{fill:#A98F8B}
+    .accent{fill:#E1141A}
+    .tile-cycle{animation:square-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    .drop-cycle{transform-box:fill-box;transform-origin:center;animation:drop-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    .flip-cycle{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    .sweep-cycle{animation:sweep-cycle 12s ease-in-out infinite}
+    .branch-cycle{stroke-dasharray:1;animation:branch-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    @keyframes square-cycle{0%,15%,100%{opacity:1}20%{opacity:.08}34%{opacity:.08}48%{opacity:1}}
+    @keyframes drop-cycle{0%,15%,100%{opacity:1;transform:translateY(0)}20%{opacity:.08;transform:translateY(-8px)}34%{opacity:.08;transform:translateY(-8px)}48%{opacity:1;transform:translateY(0)}}
+    @keyframes flip-cycle{0%,15%,100%{opacity:1;transform:rotateY(0)}20%{opacity:.08;transform:rotateY(90deg)}34%{opacity:.08;transform:rotateY(90deg)}48%{opacity:1;transform:rotateY(0)}}
+    @keyframes sweep-cycle{0%,20%{opacity:0;transform:translateX(-80px)}30%{opacity:.26}45%{opacity:0;transform:translateX(520px)}100%{opacity:0;transform:translateX(520px)}}
+    @keyframes branch-cycle{0%,15%,100%{stroke-dashoffset:0}20%,34%{stroke-dashoffset:1}48%{stroke-dashoffset:0}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;opacity:1!important;transform:none!important}.sweep-cycle{display:none!important}}
+  </style>
+  <rect x="1" y="1" width="278" height="86" fill="#140A0B" rx="18" class="card-bg"/>
+  <text x="32" y="38" font-family="JetBrains Mono,monospace" font-size="13" fill="#A98F8B" letter-spacing="1.5">EMAIL</text>
+  
+  <g class="font-text">
+    <g transform="translate(24 45)" fill="none" stroke="#E1141A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/>
+    </g>
+    <text x="58" y="61" font-family="JetBrains Mono,monospace" font-size="12" fill="#FBF3EC" >Email</text>
+    <text x="256" y="61" font-family="JetBrains Mono,monospace" font-size="13" fill="#A98F8B" text-anchor="end">↗</text>
+  </g></svg>

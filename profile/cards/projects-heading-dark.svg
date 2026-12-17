@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="104" viewBox="0 0 1280 104" role="img" aria-label="Selected projects">
+  <style>
+    @font-face{font-family:JetBrains Mono;src:url(data:font/woff2;base64,d09GMgABAAAAAAVEABAAAAAACrQAAATpAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhx+BmA/U1RBVF4AZBEICohkhwQLKgABNgIkA1AEIAWEPgcgDAcbjghRVFGKyb5IsDlrcO1FuCByj3Lemq2ltURdjET0IvT3md3x8P/749vnvg9yHGdNApAAxYmToVBmTQMTUaEGp8ni+3m78s1JWmFW89eze5rzLORDGbNOnXRwCalMyphtG9sT2MOZwoKt2dSjeGdpo2r/+wfAjoSDY6a7NU6HiRMZDfFW0ZT9/9T8gsnRTZH0/Pb4g+4GB/ur4+nZBSoASQjVQqBMhx7Y1OnGVahQAHkOAmVGQ4o6th/YMdNRqENMmbQ6oOo96ZzwFLFjtysMFQgkDcoEQonQB1NUaM6ENpiGCECQamcvUZCWxFGFpP08CsyBy8cq7FCARClbOLPq7MkA7upxI/vbO/QjbVQP7Pi7j6Qh6Qt6lG6QSWiYutCAoj2b/WkM/2iOjFULQ7QpkwkpagBiox1SFMRR0k0kxaZYBeI+DbpsYU1EFyuxEKjRoBg9NEhGS9bcyPMKA9GzLKD8bf7FA7fcdMN1y2BsV4gpmmpEath5GNAEYjqIq6hp1LrAWOFAUmBVbldRX1rZU1GFLlBX1FRXdbu2bS0qmmqqK//3kO/eabCH72Nj1YFLP2LrQ5UXWD0Pf/iA2fr4cZjrPXg553sHmu9NFftLZkBq0Ilqo1msQ7p4BO3I6CyzeRnioMzDH7h0DpVVzUjLhSGB+by8Hovw65JBN1esoltn0kPIsJj4Xe3IiobE6lYVzaVX0Q2tiqaRv17QYvPq1q6FxMpbm0u+UzHzVgKKY+W7SvA+th6ID3AP8q7ly0t33LXFntQbx5fqT67Ozq3hMo7JxlTuW9qV65BYoiPluwtZMZLyeIRUnAMGsrO4VoJEXAvaC0I2NsdC0DIFwnFEyAwyFGMuKaMVHGv9KrDiyz2tlyd0KIeVQieaQ+tcdCFSj4YJ/+IucH+5Qhn+TCxPFBsosH29Sq3/l1BiFQSoc/xz1H46O9S2N5fx0kqNTqFgp1Rev0ZVVjz5DKS+0AdJCugv+R/xjhJd0dLI5Y2M+T3eXlw7ehkCWVnsXTLYFqtYQ2g0EBVEFcQSLkMyUua7cbE8Rjg7mL/8U7m4fBsi+Ha5hurUzN4pXKOTyjRa/FTLD/5DOLg8i5w0Bojmi/LgEV6Gf+CgUKkR40q18CDsOi9DsFVLC0i5Uq6RCmbmiLvOPrJtKaTHues2JmFPBWGT5iskuFghYM8yiOeufl3bYoSUCLbcLMj3PaL+Uo8OQXhDcUcT3SQRq6USXC2xXM6gkljTLY49GBz6aMiQR0MHH0jFakBUKVb7XwFYA14EYm+cyVsxPX9wIYE0pgCNvnDsrh77rSLLPsGr5ycug8O/fPr5l0ikzewjiiQQfE+IsINe/zgwtqqhqqKxyuLBJpjBDTYIwCykDHSXFIJOJ8DwmfWZvFUH39DETilxUdFWR8sklNsvEwWluOlnxgsdvvGSKo95mbFO8wqM4uUVamPkFhlhiC+o0KQrWEIMedUqlH3nGlVYLCbCIUovzSEswGWDR4CPXxrJIw1JcgiISpkXExUzi+LhkxHmkLTOIykl0PVbA9jmsLGwphsGuICBzgkzC0dC8M27C/3fsF0pJq4geUXxUTVMzzVgtQKeARx5oSVJMUEerqkuQibK+MUkB2kmltwoLS5FjIHBJ9CZn+E0x/XsgzE2GCrjuv9oUjGQb8QGgp17NfJ9xyEAAA==) format('woff2');font-weight:400}
+    .card-bg{fill:#140A0B;stroke:#2E1A1C;stroke-width:2}
+    .primary{fill:#FBF3EC}
+    .secondary{fill:#A98F8B}
+    .accent{fill:#E1141A}
+    .tile-cycle{animation:square-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    .drop-cycle{transform-box:fill-box;transform-origin:center;animation:drop-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    .flip-cycle{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    .sweep-cycle{animation:sweep-cycle 12s ease-in-out infinite}
+    .branch-cycle{stroke-dasharray:1;animation:branch-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    @keyframes square-cycle{0%,15%,100%{opacity:1}20%{opacity:.08}34%{opacity:.08}48%{opacity:1}}
+    @keyframes drop-cycle{0%,15%,100%{opacity:1;transform:translateY(0)}20%{opacity:.08;transform:translateY(-8px)}34%{opacity:.08;transform:translateY(-8px)}48%{opacity:1;transform:translateY(0)}}
+    @keyframes flip-cycle{0%,15%,100%{opacity:1;transform:rotateY(0)}20%{opacity:.08;transform:rotateY(90deg)}34%{opacity:.08;transform:rotateY(90deg)}48%{opacity:1;transform:rotateY(0)}}
+    @keyframes sweep-cycle{0%,20%{opacity:0;transform:translateX(-80px)}30%{opacity:.26}45%{opacity:0;transform:translateX(520px)}100%{opacity:0;transform:translateX(520px)}}
+    @keyframes branch-cycle{0%,15%,100%{stroke-dashoffset:0}20%,34%{stroke-dashoffset:1}48%{stroke-dashoffset:0}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;opacity:1!important;transform:none!important}.sweep-cycle{display:none!important}}
+  </style>
+  <rect x="1" y="1" width="1278" height="102" fill="#140A0B" rx="18" class="card-bg"/>
+  <text x="32" y="38" font-family="JetBrains Mono,monospace" font-size="13" fill="#A98F8B" letter-spacing="1.5">SELECTED PROJECTS</text>
+  
+  <g class="font-text">
+    <text x="32" y="74" font-family="JetBrains Mono,monospace" font-size="22" fill="#FBF3EC" letter-spacing="1">SELECTED PROJECTS</text>
+    <text x="1248" y="74" font-family="JetBrains Mono,monospace" font-size="10" fill="#A98F8B" text-anchor="end">FOUR BUILDS · OPEN SOURCE</text>
+  </g></svg>

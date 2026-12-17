@@ -1,0 +1,94 @@
+{
+  "username": "KhalidHToha",
+  "name": "KHALID H. TOHA",
+  "role": "MERN stack developer",
+  "location": "Bogura, Bangladesh",
+  "about": [
+    {
+      "message": "building an animated square-grid GitHub profile README",
+      "period": "today"
+    },
+    {
+      "message": "exploring modern full-stack architecture and clean UI animations",
+      "period": "this week"
+    },
+    {
+      "message": "shipped a responsive web application with REST API integration",
+      "period": "last month"
+    },
+    {
+      "message": "init: started my coding journey, Rangpur",
+      "period": "2022"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "Python",
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "MongoDB",
+    "PostgreSQL",
+    "Supabase",
+    "Git",
+    "GitHub",
+    "Figma"
+  ],
+  "projects": [
+    {
+      "name": "AmarMart",
+      "url": "https://github.com/KhalidHToha/AmarMart",
+      "description": "Multi-category Bangladeshi e-commerce web app with admin dashboard",
+      "language": "TypeScript",
+      "tags": ["React", "Supabase", "Tailwind"]
+    },
+    {
+      "name": "eshop-bd",
+      "url": "https://github.com/KhalidHToha/eshop-bd",
+      "description": "Full-stack e-commerce platform with JWT auth and local payment methods",
+      "language": "JavaScript",
+      "tags": ["React", "Node.js", "MongoDB"]
+    },
+    {
+      "name": "IP-To-Router-Scanner",
+      "url": "https://github.com/KhalidHToha/IP-To-Router-Scanner",
+      "description": "Multi-threaded network scanner for IP discovery and router detection",
+      "language": "Python",
+      "tags": ["Networking", "CLI", "Security"]
+    },
+    {
+      "name": "TechWave",
+      "url": "https://github.com/KhalidHToha/TechWave",
+      "description": "Responsive modern tech landing page and web interface",
+      "language": "HTML",
+      "tags": ["HTML5", "CSS3", "Responsive"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/khaledh.toha/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/KhalidHToha",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/khalid-h-toha",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:khalidhtoha@gmail.com",
+      "icon": "email"
+    }
+  ]
+}

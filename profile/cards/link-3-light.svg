@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="88" viewBox="0 0 280 88" role="img" aria-label="LinkedIn">
+  <style>
+    @font-face{font-family:JetBrains Mono;src:url(data:font/woff2;base64,d09GMgABAAAAAASQABAAAAAACTAAAAQ1AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AbBEICoYMhGQLIAABNgIkAzwEIAWEPgcgDAcbUAfIngNue/S1jLoCVVJqG/ingesZRJWzyuqWHXZLGs8S8SBqyMuIb6Q/GxaO6IXowbldLD1UVhGN0E66NlQmdhMeem//brQXJBYk2AtowmECOYdnsPU/QC/s6e9V/S8UDcbHFgnFOLjmpLUpAZrkY8yuBVLBWktS7fWw3cAgXYvP+oQI4AAACgvBjxAgiGBjI7i4CAIYGmpIMrIKynGwABKJAAIYekqjzawGz9gFs3ABKffym2J+mEJAP5kxe/wMHEAIsAAgcBc/CkEIYqmw7MEHapsKo5Cfj5ZRbCIFRUGQgFqYmHeh8Ngtbf/OCM6vF7OmyOlP41Ct1XvQlA9BCKCAmjTQklo8ecoCAaa+Y2dICKG12vxoBCXJAAigASWW7AF1H1DtpTIKRZ4CUIA2LJD8Iy3CFKpLplFk8kUSEMWlS8jgCyX+/Z/g7rrjtvPOOOt0QjBMkESiHSAVNS7PjSLVgbqgJgBQSAgpfSIRkNF+Tsc4juuvXiepvjFubcf22dujUXJNJGIq7e1x0Wtjxtg+F4cYUlJbnCQjLsayWdlF2cPt8FAzzChLbrndqJHHYjHRWG9GHd1HOnabrZW1cTcmyrlVyliSmA5rIpXb4ywpZrZFsCa6gMHp3BaF082xt79oYkciw6nUtWGQVrnqTFgVotJgxG67uz+NXvt6pTWnb3vocR/1Jz9gzf0R7x9kT+rVd2x6i/S+44ou2eOKx6fl5aa1SE32HM+/Lnj5X7QtbavzPeg42Pugt4lzgViH9ZtxdnnC9VEPl02+Wjq1B1WTt+R5XGvJJ3PqWjmqpOWxqhr58Zw6+slaHcMOehNmjjo7evzMsozS3ME1a8qKM8PeD5taveaQ0pxWhX2HZA4+NDjB7dsvNT3lUEoi0546pkfPUUNsac+RBT8Ve0emjK3spf7MjEE9f/0PC2QsKGmT1io1JXPwoNTM1EY+Ksazddc8K3LH41XDDk87/cXk2757Taae/pX/5n4Mm1qjZWphVmbZ2InhecOmDPi+d9+U9JRRTL9mpY0ae82aeY0blaK1xgB+kkJyLCUUKiiqgw46txFA9bbqfvTHjVdo4G+Orr8DfPgvHUOH18uf/+q3piqsvwB+FAAC31CqwjPwOWqASuALqTBXDe7gL6K1qBqrdSDg9Z3uFL4WQIi9BLiO3+xxGgXYbEMjVhC4z58ULTT0EVqRxHO0ZqB9aIuOJqF91FeA8tNeczIBh9oiywQdo0M4mP9UMgbwZKSPlK/2IVA/JxCFEbUAVPOUPqhUJZZJZeY8ENYQPkpHUKlCZVJAd5111003uARICqAQIB1AdsqzO724VfmJ+XuZ3KB8YwDormusa6q8B2AVd+5XopRhoB+0X6pGjciUqwRtTSbXcpWtLqF+Mjr7RRpfC+NlpOUJ9S7f6xjTBLQlJtoAIf62JDbO2gkAAA==) format('woff2');font-weight:400}
+    .card-bg{fill:#FBF3EC;stroke:#EAD3CC;stroke-width:2}
+    .primary{fill:#1E0B0C}
+    .secondary{fill:#7A5E5A}
+    .accent{fill:#E1141A}
+    .tile-cycle{animation:square-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    .drop-cycle{transform-box:fill-box;transform-origin:center;animation:drop-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    .flip-cycle{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    .sweep-cycle{animation:sweep-cycle 12s ease-in-out infinite}
+    .branch-cycle{stroke-dasharray:1;animation:branch-cycle 12s ease-in-out infinite;animation-delay:var(--delay,0ms);animation-fill-mode:both}
+    @keyframes square-cycle{0%,15%,100%{opacity:1}20%{opacity:.08}34%{opacity:.08}48%{opacity:1}}
+    @keyframes drop-cycle{0%,15%,100%{opacity:1;transform:translateY(0)}20%{opacity:.08;transform:translateY(-8px)}34%{opacity:.08;transform:translateY(-8px)}48%{opacity:1;transform:translateY(0)}}
+    @keyframes flip-cycle{0%,15%,100%{opacity:1;transform:rotateY(0)}20%{opacity:.08;transform:rotateY(90deg)}34%{opacity:.08;transform:rotateY(90deg)}48%{opacity:1;transform:rotateY(0)}}
+    @keyframes sweep-cycle{0%,20%{opacity:0;transform:translateX(-80px)}30%{opacity:.26}45%{opacity:0;transform:translateX(520px)}100%{opacity:0;transform:translateX(520px)}}
+    @keyframes branch-cycle{0%,15%,100%{stroke-dashoffset:0}20%,34%{stroke-dashoffset:1}48%{stroke-dashoffset:0}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;opacity:1!important;transform:none!important}.sweep-cycle{display:none!important}}
+  </style>
+  <rect x="1" y="1" width="278" height="86" fill="#FBF3EC" rx="18" class="card-bg"/>
+  <text x="32" y="38" font-family="JetBrains Mono,monospace" font-size="13" fill="#7A5E5A" letter-spacing="1.5">LINKEDIN</text>
+  
+  <g class="font-text">
+    <g transform="translate(24 45)" fill="none" stroke="#E1141A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7m0-10h.01M11 17v-7m0 3c0-2 5-2 5 0v4"/>
+    </g>
+    <text x="58" y="61" font-family="JetBrains Mono,monospace" font-size="12" fill="#1E0B0C" >LinkedIn</text>
+    <text x="256" y="61" font-family="JetBrains Mono,monospace" font-size="13" fill="#7A5E5A" text-anchor="end">↗</text>
+  </g></svg>
